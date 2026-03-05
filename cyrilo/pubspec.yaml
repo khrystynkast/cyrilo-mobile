@@ -1,0 +1,105 @@
+name: Cyrilo
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.16.0
+  cupertino_icons: ^1.0.6
+  signature: ^5.3.0
+  flutter_colorpicker: ^0.4.0
+  flutter_bloc: ^8.1.6
+  http: ^1.2.2
+  logger: ^2.4.0
+  opencv_dart: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/zz1.png
+    - assets/images/zz2.png
+    - assets/images/zz3.png
+    - assets/images/zz4.png
+    - assets/images/zz5.png
+    #litera
+    - assets/litera/a.png
+    - assets/litera/b.png
+    - assets/litera/c.png
+    - assets/litera/ch.png
+    - assets/litera/cz.png
+    - assets/litera/d.png
+    - assets/litera/e.png
+    - assets/litera/f.png
+    - assets/litera/g.png
+    - assets/litera/h.png
+    - assets/litera/i.png
+    - assets/litera/j.png
+    - assets/litera/ja.png
+    - assets/litera/ji.png
+    - assets/litera/ju.png
+    - assets/litera/k.png
+    - assets/litera/l.png
+    - assets/litera/m.png
+    - assets/litera/n.png
+    - assets/litera/o.png
+    - assets/litera/r.png
+    - assets/litera/s.png
+    - assets/litera/sz.png
+    - assets/litera/szcz.png
+    - assets/litera/t.png
+    - assets/litera/u.png
+    - assets/litera/w.png
+    - assets/litera/y.png
+    - assets/litera/z.png
+    - assets/litera/zz.png
+    #giff
+    - assets/giff/a.gif
+    - assets/giff/b.gif
+    - assets/giff/c.gif
+    - assets/giff/ch.gif
+    - assets/giff/cz.gif
+    - assets/giff/d.gif
+    - assets/giff/e.gif
+    - assets/giff/f.gif
+    - assets/giff/g.gif
+    - assets/giff/h.gif
+    - assets/giff/i.gif
+    - assets/giff/j.gif
+    - assets/giff/ja.gif
+    - assets/giff/je.gif
+    - assets/giff/ji.gif
+    - assets/giff/ju.gif
+    - assets/giff/k.gif
+    - assets/giff/l.gif
+    - assets/giff/m.gif
+    - assets/giff/n.gif
+    - assets/giff/o.gif
+    - assets/giff/p.gif
+    - assets/giff/r.gif
+    - assets/giff/s.gif
+    - assets/giff/sz.gif
+    - assets/giff/szcz.gif
+    - assets/giff/t.gif
+    - assets/giff/u.gif
+    - assets/giff/w.gif
+    - assets/giff/y.gif
+    - assets/giff/z.gif
+    - assets/giff/zz.gif

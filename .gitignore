@@ -1,0 +1,74 @@
+# -------------------------
+# Flutter / Dart
+# -------------------------
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.metadata
+
+# -------------------------
+# Platform-specific (Android/iOS/macOS/Linux/Windows)
+# -------------------------
+# Android
+android/.gradle/
+android/local.properties
+android/.DS_Store
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.DS_Store
+
+# macOS
+macos/Flutter/ephemeral/
+macos/.DS_Store
+
+# Linux
+linux/flutter/ephemeral/
+
+# Windows
+windows/flutter/ephemeral/
+
+# Web
+web/.DS_Store
+
+# -------------------------
+# IDE / Editors
+# -------------------------
+.vscode/
+.idea/
+*.iml
+
+# -------------------------
+# System files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Python virtual environments
+# -------------------------
+myenv/
+venv/
+.env
+__pycache__/
+*.pyc
+newenv/
+venv/
+myenv/
+
+
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# imge files
+# -------------------------
+captured_images/
